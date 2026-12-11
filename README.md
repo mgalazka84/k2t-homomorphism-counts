@@ -1,6 +1,6 @@
 # Detecting $K_{2,t}$ minors with two homomorphism counts
 
-**Supplementary Material S1**
+**Verification code and example graphs**
 
 Marek Gałązka and Hanna Wdowicka
 
@@ -8,7 +8,7 @@ This repository contains the verification programs, exact outputs and example gr
 
 ## Quick start
 
-From the root of the repository or the unpacked supplement, run
+From the root of the repository, run
 
     python3 check_figures.py
     python3 check_examples.py
