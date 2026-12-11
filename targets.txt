@@ -1,0 +1,6 @@
+t target vertices edges hom_K2t
+3 A 56 708 6553704
+3 B 56 708 6543912
+4 A 120 3280 10354693600
+4 B 120 3280 10353580000
+Example checks passed

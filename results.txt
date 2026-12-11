@@ -1,0 +1,20 @@
+Thm4: H labels roots_x_inputs strict_X requires_contraction_X max_min_contractions ordinary_minor_disagreements_X
+n2_mask1 2 418 202 0 0 0
+n3_mask3 3 627 193 0 0 0
+n3_mask7 3 627 166 19 1 0
+n4_mask11 4 836 164 0 0 0
+n4_mask13 4 836 171 0 0 0
+n4_mask15 4 836 151 14 1 0
+n4_mask30 4 836 136 3 1 0
+n4_mask31 4 836 121 13 2 0
+n4_mask63 4 836 72 21 2 0
+K2,3 5 1045 76 8 1 0
+K2,4 6 1254 20 0 0 0
+K3,3 6 1254 10 0 0 0
+K5 5 1045 11 4 1 0
+bases=13 roots=54 total=11286
+linear_forests target_order=26 accepted=30 strict=32 double_zero=147
+edgeless target_order=2 accepted=7 strict=0 double_zero=202
+H=K3 X=C4 complete_fibre=0 hom0=162 hom1=114
+H=K3 X=C4 complete_fibre=1 hom0=276 hom1=276
+OK

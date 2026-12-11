@@ -1,0 +1,21 @@
+t n graphs minor_free minor_present above_color_bound
+3 0 1 1 0 0
+3 1 1 1 0 0
+3 2 2 2 0 0
+3 3 8 8 0 0
+3 4 64 64 0 0
+3 5 1024 918 106 1
+3 6 32768 20284 12484 172
+4 0 1 1 0 0
+4 1 1 1 0 0
+4 2 2 2 0 0
+4 3 8 8 0 0
+4 4 64 64 0 0
+4 5 1024 1024 0 0
+4 6 32768 31232 1536 1
+t=3 gap on K2,t before colour product = 48
+t=4 gap on K2,t before colour product = 384
+t=5 gap on K2,t before colour product = 3840
+t=6 gap on K2,t before colour product = 46080
+t=7 gap on K2,t before colour product = 645120
+t=8 gap on K2,t before colour product = 10321920

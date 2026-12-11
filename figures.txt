@@ -1,0 +1,2 @@
+Figure 1: 10 vertices, 12 edges, 7 odd vertices, C is a 6-cycle, quotient K(2,3)
+Figure 2: 24 strict labellings, 2 lifts each at twist 0, counts 162 114 276 276
